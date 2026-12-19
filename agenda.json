@@ -2,6 +2,15 @@
   "fuso": "America/Fortaleza",
   "posts": [
     {
+      "id": "sab-19-reel-explicando",
+      "quando": "2026-12-19 15:30",
+      "tipo": "REEL",
+      "midias": [
+        "media/Sab_19-12_Reel_Valle_GL_explicando.mp4"
+      ],
+      "legenda": "De onde vem o nome Valle GL? Do Vale do São Francisco.\n\nA Valle GL é tecnologia pensada para os negócios do Vale do São Francisco, do Sertão do Araripe e do Cariri: plaquinhas NFC para avaliações no Google, Pix, Wi-Fi, WhatsApp e Instagram, landing pages e páginas de links.\n\nSeja visto. Chame no direct.\n\n#ValleGL #ValeDoSaoFrancisco #SertaoDoAraripe #Cariri #ValeNFC"
+    },
+    {
       "id": "seg-21-carrossel",
       "quando": "2026-12-21 18:30",
       "tipo": "CARROSSEL",
