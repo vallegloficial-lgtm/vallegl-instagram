@@ -146,6 +146,14 @@ def main():
     if not TOKEN:
         sys.exit("Falta o segredo IG_TOKEN no repositório.")
     modo = sys.argv[1] if len(sys.argv) > 1 else "agendados"
+    if modo == "verificar":
+        for host in ("https://graph.facebook.com", "https://graph.instagram.com"):
+            for cam, par in (("me", {"fields": "id,name"}), ("me", {"fields": "user_id,username"}),
+                             ("me/assigned_instagram_accounts", {}), ("me/accounts", {"fields": "instagram_business_account{id,username}"})):
+                try:
+                    print("DIAG", host, cam, "->", json.dumps(chamar("GET", cam, par, host=host))[:400])
+                except Exception as e:
+                    print("DIAG", host, cam, "-> falhou:", str(e)[:300])
     ig = id_da_conta()
     if modo == "verificar":
         conta = chamar("GET", ig, {"fields": "username"})
