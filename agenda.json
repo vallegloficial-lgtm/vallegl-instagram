@@ -1,0 +1,75 @@
+{
+  "fuso": "America/Fortaleza",
+  "posts": [
+    {
+      "id": "seg-21-carrossel",
+      "quando": "2026-12-21 18:30",
+      "tipo": "CARROSSEL",
+      "midias": [
+        "media/Seg_21-12_01.jpg",
+        "media/Seg_21-12_02.jpg",
+        "media/Seg_21-12_03.jpg",
+        "media/Seg_21-12_04.jpg",
+        "media/Seg_21-12_05.jpg",
+        "media/Seg_21-12_06.jpg"
+      ],
+      "legenda": "Seu cliente amou o atendimento e saiu sem avaliar? Normal.\n\nQuase nunca é falta de vontade, é que ninguém deixou o caminho fácil para ele.\n\nNo carrossel tem os 4 motivos mais comuns. Qual deles acontece no seu negócio? Comenta 1, 2, 3 ou 4 que a gente responde.\n\nQuer mais avaliações no Google sem ficar pedindo toda hora? A Vale NFC deixa o caminho pronto no balcão.\n\n#AvaliacoesGoogle #ValeDoSaoFrancisco #SertaoDoAraripe"
+    },
+    {
+      "id": "ter-22-reel",
+      "quando": "2026-12-22 19:00",
+      "tipo": "REEL",
+      "midias": [
+        "media/Ter_22-12_Reel_Ele_clica_onde.mp4"
+      ],
+      "legenda": "Seu cliente chegou no seu perfil. O link da bio leva ele pra onde?\n\nA Valle GL cria sua página de links com a sua logo e botões pra WhatsApp, Instagram, clube, localização e o que mais você quiser. Também faz landing pages pra captar contatos.\n\nSeja visto. Chame no direct.\n\n#landingpage #linknabio #marketingdigital #valedosaofrancisco"
+    },
+    {
+      "id": "qua-23-carrossel",
+      "quando": "2026-12-23 18:30",
+      "tipo": "CARROSSEL",
+      "midias": [
+        "media/Qua_23-12_01.jpg",
+        "media/Qua_23-12_02.jpg",
+        "media/Qua_23-12_03.jpg",
+        "media/Qua_23-12_04.jpg",
+        "media/Qua_23-12_05.jpg",
+        "media/Qua_23-12_06.jpg",
+        "media/Qua_23-12_07.jpg"
+      ],
+      "legenda": "Encostou, avaliou. E não é só no Google.\n\nA mesma plaquinha pode levar seu cliente para as avaliações no Google, para o seu Pix, para a senha do Wi-Fi, para o seu WhatsApp ou para o seu Instagram. Tudo num toque do celular, sem baixar app.\n\nQual dessas você colocaria no seu balcão? Comenta o número de 1 a 5.\n\n#ValeNFC #AvaliacoesGoogle #ValeDoSaoFrancisco"
+    },
+    {
+      "id": "qui-24-reel",
+      "quando": "2026-12-24 11:00",
+      "tipo": "REEL",
+      "midias": [
+        "media/Qui_24-12_Reel_Avaliar_no_Google.mp4"
+      ],
+      "legenda": "Seja visto. Chame no direct e veja a Vale NFC funcionando no seu balcão.\n\nSeu cliente quer te avaliar no Google, mas o caminho é longo: abrir, buscar, achar o perfil, rolar, achar o botão. Com a plaquinha, ele encosta o celular e a página de avaliação abre na hora.\n\nTem plaquinha de avaliações no Google, Pix, Wi-Fi, WhatsApp e Instagram, em preto ou branco.\n\n#ValeNFC #AvaliacoesGoogle #ValeDoSaoFrancisco"
+    },
+    {
+      "id": "sex-25-natal",
+      "quando": "2026-12-25 09:00",
+      "tipo": "FOTO",
+      "midias": [
+        "media/Sex_25-12_01.jpg"
+      ],
+      "legenda": "Feliz Natal, Vale do São Francisco 🎄\n\nPara todo dono de restaurante, barbearia, clínica, salão e loja que trabalhou até a última hora neste fim de ano: boas festas e um 2027 de casa cheia.\n\nValle GL, Tecnologia & Inovação.\n\n#FelizNatal #ValeDoSaoFrancisco #ValleGL"
+    },
+    {
+      "id": "dom-27-carrossel",
+      "quando": "2026-12-27 18:00",
+      "tipo": "CARROSSEL",
+      "midias": [
+        "media/Dom_27-12_01.jpg",
+        "media/Dom_27-12_02.jpg",
+        "media/Dom_27-12_03.jpg",
+        "media/Dom_27-12_04.jpg",
+        "media/Dom_27-12_05.jpg",
+        "media/Dom_27-12_06.jpg"
+      ],
+      "legenda": "Teste rápido de domingo: seu perfil no Google está pronto para 2027?\n\nArraste, conte quantos itens você já tem e comenta o seu número de 0 a 5. Sem roubar.\n\nFaltou o item das avaliações recentes? A Vale NFC ajuda a trazer avaliações no Google toda semana, com um toque no balcão. Chame no direct.\n\n#GoogleMeuNegocio #AvaliacoesGoogle #SertaoDoAraripe"
+    }
+  ]
+}

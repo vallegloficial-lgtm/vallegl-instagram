@@ -1,0 +1,55 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # a cada 15 minutos (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "verificar (só testa o token), agendados (posta o que já deu a hora) ou agora (posta um item)"
+        required: true
+        default: verificar
+        type: choice
+        options: [verificar, agendados, agora]
+      item:
+        description: "Só para o modo 'agora': id do item da agenda (ex.: ter-22-reel)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          MODO: ${{ github.event.inputs.modo || 'agendados' }}
+          ITEM: ${{ github.event.inputs.item }}
+        run: python3 scripts/publicar.py "$MODO" "$ITEM"
+
+      - name: Registrar o que foi postado
+        if: always()
+        run: |
+          if ! git diff --quiet state/postados.json; then
+            git config user.name "publicador-vallegl"
+            git config user.email "actions@users.noreply.github.com"
+            git add state/postados.json
+            git commit -m "Registro de postagem"
+            git pull --rebase
+            git push
+          fi
