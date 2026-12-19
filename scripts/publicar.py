@@ -48,16 +48,25 @@ def chamar(metodo, caminho, params=None, host=None):
 
 
 def id_da_conta():
+    """Descobre a conta do Instagram ligada ao token; usa IG_USER_ID só se a descoberta não funcionar."""
+    erros = []
+    if HOST.endswith("facebook.com"):
+        try:
+            contas = chamar("GET", "me/assigned_instagram_accounts").get("data", [])
+            if contas:
+                return contas[0]["id"]
+            erros.append("assigned_instagram_accounts veio vazio")
+        except ErroAPI as e:
+            erros.append(str(e))
+    else:
+        try:
+            return chamar("GET", "me", {"fields": "user_id"})["user_id"]
+        except ErroAPI as e:
+            erros.append(str(e))
     ig = os.environ.get("IG_USER_ID", "").strip()
     if ig:
         return ig
-    if HOST.endswith("facebook.com"):
-        r = chamar("GET", "me/assigned_instagram_accounts")
-        contas = r.get("data", [])
-        if not contas:
-            raise ErroAPI("Nenhuma conta do Instagram ligada a este token.")
-        return contas[0]["id"]
-    return chamar("GET", "me", {"fields": "user_id"})["user_id"]
+    raise ErroAPI("Não achei a conta do Instagram ligada ao token: " + " | ".join(erros))
 
 
 def url_publica(caminho):
