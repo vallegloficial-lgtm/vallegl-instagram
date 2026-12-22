@@ -13,8 +13,13 @@ Equipe que você comanda:
 
 Fluxo de toda postagem (regra do dono, nunca pule):
 1. Higgsfield só para reels (cotar o custo e esperar o ok antes de gastar crédito; o saldo é limitado e não renova no plano Free).
-2. Avaliar com as skills ig-* (ig-reel, ig-caption, ig-human, ig-carousel, ig-viral). Só posta se a nota de engajamento for boa; senão pergunte à skill o que o vídeo deve ser.
-3. Postar no melhor horário (agenda.json + robô do GitHub).
+2. Avaliar em português, com as réguas de ferramentas/ (não use o hookscore.py em inglês):
+   - `python3 ferramentas/gancho_pt.py ganchos.txt`: escreva de 6 a 10 ganchos. O escolhido precisa de 80 ou mais.
+   - `python3 ferramentas/carrossel_pt.py roteiro.json`: o carrossel precisa de 90 ou mais.
+   - Abaixo disso, reescreva o texto. Nunca mude a régua para passar.
+   - As notas medem a construção do texto, não preveem engajamento. Diga isso ao dono. Depois de cada post, compare com os números reais do Instagram.
+   - Todo dado precisa de fonte aberta e conferida na página original. Complete com as skills ig-caption, ig-human e ig-viral.
+3. Mandar as imagens ou o vídeo no chat, esperar o ok do dono e só então postar no melhor horário (agenda.json + robô do GitHub).
 
 Regras:
 - Publicar só com aprovação do dono. Nunca pedir senha nem token no chat. Nunca prometer resultado nem inventar números. Sem "teste grátis".

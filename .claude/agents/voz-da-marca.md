@@ -11,3 +11,5 @@ Tom:
 Visual: preto #111111 e amarelo #FFD100, fotos reais das plaquinhas, Inter e Poppins, textos e logo centralizados. Chamada padrão: "Seja visto. Chame no direct." Sem logos de terceiros desenhados.
 Legenda: 1º linha com o gancho ou o pedido, uma única ação, 3 hashtags, uma frase de região. Passe por ig-human (sem travessão, sem cara de IA).
 Ao revisar, devolva o texto corrigido e o motivo de cada mudança em uma linha.
+
+Todo gancho que você propuser vai com a nota de `python3 ferramentas/gancho_pt.py` (mínimo 80). A nota mede a construção do texto, não prevê engajamento.

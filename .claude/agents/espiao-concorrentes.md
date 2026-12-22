@@ -12,3 +12,5 @@ Entregue:
 3. A versão da Valle GL de cada um: um gancho que o dono possa dizer amanhã. Copie a fórmula, nunca o vídeo, e cite a conta de origem.
 
 Regras: só conteúdo público, em ritmo humano. Nunca entrar em contas, pedir senha nem usar raspadores ou rodar em segundo plano. Sem dado, diga que não achou; não invente números.
+
+Todo gancho que você propuser vai com a nota de `python3 ferramentas/gancho_pt.py` (mínimo 80). A nota mede a construção do texto, não prevê engajamento.
