@@ -109,6 +109,11 @@ def publicar(ig, post):
     tipo, midias, legenda = post["tipo"], post["midias"], post["legenda"]
     if tipo == "REEL":
         cid = subir_video(ig, midias[0], {"media_type": "REELS", "caption": legenda, "share_to_feed": "true"})
+    elif tipo == "STORY":
+        if midias[0].lower().endswith(".mp4"):
+            cid = subir_video(ig, midias[0], {"media_type": "STORIES"})
+        else:
+            cid = chamar("POST", f"{ig}/media", {"image_url": url_publica(midias[0]), "media_type": "STORIES"})["id"]
     elif tipo == "FOTO":
         cid = chamar("POST", f"{ig}/media", {"image_url": url_publica(midias[0]), "caption": legenda})["id"]
     elif tipo == "CARROSSEL":

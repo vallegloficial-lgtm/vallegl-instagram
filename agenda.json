@@ -74,12 +74,21 @@
     },
     {
       "id": "sex-25-natal",
-      "quando": "2026-12-25 09:00",
-      "tipo": "FOTO",
+      "quando": "2026-12-24 18:45",
+      "tipo": "REEL",
       "midias": [
-        "media/Sex_25-12_01.jpg"
+        "media/Natal_feed_musica.mp4"
       ],
       "legenda": "Feliz Natal, Vale do São Francisco 🎄\n\nPara todo dono de restaurante, barbearia, clínica, salão e loja que trabalhou até a última hora neste fim de ano: boas festas e um 2027 de casa cheia.\n\nValle GL, Tecnologia & Inovação.\n\n#FelizNatal #ValeDoSaoFrancisco #ValleGL"
+    },
+    {
+      "id": "qui-24-natal-story",
+      "quando": "2026-12-24 18:45",
+      "tipo": "STORY",
+      "midias": [
+        "media/Natal_story_musica.mp4"
+      ],
+      "legenda": ""
     },
     {
       "id": "dom-27-carrossel",
