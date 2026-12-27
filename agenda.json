@@ -103,6 +103,54 @@
         "media/Dom_27-12_carrossel_06.jpg"
       ],
       "legenda": "Contei os passos para avaliar uma loja no Google: 6. Com a plaquinha, 1 toque.\n\nAbrir o Google, digitar o nome, achar o perfil, rolar, tocar em avaliar, escrever. Cada passo é uma chance de o cliente desistir.\n\nA plaquinha NFC da Vale NFC encurta tudo: o cliente aproxima o celular e a página de avaliações no Google abre direto. Funciona em celulares compatíveis com NFC.\n\nComenta PLAQUINHA que eu te mando os modelos no direct.\n\n#valenfc #plaquinhanfc #avaliacoesnogoogle"
+    },
+    {
+      "id": "seg-28-carrossel",
+      "quando": "2026-12-28 18:30",
+      "tipo": "CARROSSEL",
+      "midias": [
+        "media/Seg_28-12_carrossel_01.jpg",
+        "media/Seg_28-12_carrossel_02.jpg",
+        "media/Seg_28-12_carrossel_03.jpg",
+        "media/Seg_28-12_carrossel_04.jpg",
+        "media/Seg_28-12_carrossel_05.jpg",
+        "media/Seg_28-12_carrossel_06.jpg",
+        "media/Seg_28-12_carrossel_07.jpg"
+      ],
+      "legenda": "Vai abrir dia 31? Avise o Google hoje.\n\nSeu cliente olha o horário no celular antes de sair de casa. Se estiver errado, ele chega e acha a porta fechada.\n\nNo seu Perfil da Empresa: Editar, Informações comerciais, Horário. Ache o horário especial, marque 31/12 e 1º/1 e salve. A semana normal continua igual.\n\nAtendemos o Vale do São Francisco, o Sertão do Araripe e o Cariri.\n\nComenta GOOGLE que eu te mando como a gente organiza seu perfil.\n\n#perfildaempresa #comerciolocal #valedosaofrancisco"
+    },
+    {
+      "id": "qua-30-carrossel",
+      "quando": "2026-12-30 18:30",
+      "tipo": "CARROSSEL",
+      "midias": [
+        "media/Qua_30-12_carrossel_01.jpg",
+        "media/Qua_30-12_carrossel_02.jpg",
+        "media/Qua_30-12_carrossel_03.jpg",
+        "media/Qua_30-12_carrossel_04.jpg",
+        "media/Qua_30-12_carrossel_05.jpg",
+        "media/Qua_30-12_carrossel_06.jpg",
+        "media/Qua_30-12_carrossel_07.jpg"
+      ],
+      "legenda": "5 plaquinhas, 5 problemas de balcão. Qual falta no seu?\n\nGoogle para avaliação. Instagram para seguidor. WhatsApp para conversa. Pix para a chave. Wi-Fi para a senha.\n\nComece pela que mais trava seu atendimento. Funciona em celulares compatíveis com NFC.\n\nAtendemos o Vale do São Francisco, o Sertão do Araripe e o Cariri.\n\nComenta PLAQUINHA que eu te mando os modelos no direct.\n\n#valenfc #plaquinhanfc #comerciolocal"
+    },
+    {
+      "id": "qui-31-ano-novo",
+      "quando": "2026-12-31 11:00",
+      "tipo": "REEL",
+      "midias": [
+        "media/Qui_31-12_Ano_Novo_feed.mp4"
+      ],
+      "legenda": "Feliz Ano Novo para quem abre a porta todo dia e faz o comércio da nossa região acontecer.\n\nObrigado a cada cliente que confiou na Valle GL em 2026. Que em 2027 não falte cliente no seu balcão.\n\n#feliz2027 #valedosaofrancisco #vallegl"
+    },
+    {
+      "id": "qui-31-ano-novo-story",
+      "quando": "2026-12-31 11:00",
+      "tipo": "STORY",
+      "midias": [
+        "media/Qui_31-12_Ano_Novo_story.mp4"
+      ],
+      "legenda": ""
     }
   ]
 }
