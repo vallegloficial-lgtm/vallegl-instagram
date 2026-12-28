@@ -5,11 +5,14 @@ Modos:
   python3 scripts/publicar.py verificar      -> testa o token e mostra a conta (não posta nada)
   python3 scripts/publicar.py agendados      -> posta o que já passou da hora e ainda não foi postado
   python3 scripts/publicar.py agora <id>     -> posta um item da agenda agora (ex.: ter-22-reel)
+  python3 scripts/publicar.py liberados      -> mostra quais itens o dono já autorizou no app (não posta nada)
+
+Item com "liberacao" só é postado se o dono autorizou no app e se nada mudou depois disso.
 
 Variáveis de ambiente (segredos do GitHub): IG_TOKEN e, opcional, IG_USER_ID.
 O token nunca é impresso.
 """
-import json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import hashlib, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -18,6 +21,7 @@ VERSAO = os.environ.get("IG_API_VERSION", "v26.0")
 TOKEN = os.environ.get("IG_TOKEN", "").strip()
 REPO = os.environ.get("GITHUB_REPOSITORY", "vallegloficial-lgtm/vallegl-instagram")
 RAMO = os.environ.get("GITHUB_REF_NAME", "main")
+LIBERACAO = "https://vgl-liberacao.valle-gl-oficial.workers.dev/"
 ATRASO_MAX = timedelta(hours=12)  # não posta itens com mais de 12 h de atraso
 
 # Token do login unificado (começa com EAA) usa graph.facebook.com; token do login do Instagram (IG...) usa graph.instagram.com
@@ -135,6 +139,34 @@ def publicar(ig, post):
     return r.get("id")
 
 
+def marca(p):
+    """Impressão do conteúdo (texto, hora e arquivos). Se algo mudar depois do ok do dono, ela muda."""
+    h = hashlib.sha256(json.dumps([p["id"], p["tipo"], p["quando"], p["midias"], p["legenda"]],
+                                  ensure_ascii=False, separators=(",", ":")).encode())
+    for m in p["midias"]:
+        with open(os.path.join(RAIZ, m), "rb") as f:
+            h.update(f.read())
+    return h.hexdigest()[:24]
+
+
+def liberado(p):
+    """Itens sem "liberacao" foram aprovados no chat. Os outros dependem da resposta do dono no app. Na dúvida, não posta."""
+    if not p.get("liberacao"):
+        return True, "aprovado no chat"
+    try:
+        req = urllib.request.Request(LIBERACAO + "?" + urllib.parse.urlencode({"id": p["liberacao"]}),
+                                     headers={"User-Agent": "vallegl-publicador/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.loads(r.read().decode())
+    except Exception as e:
+        return False, f"não consegui consultar a autorização ({type(e).__name__})"
+    if d.get("estado") != "sim":
+        return False, "esperando o dono autorizar no app"
+    if d.get("marca") != marca(p):
+        return False, "o conteúdo mudou depois da autorização"
+    return True, "autorizado no app"
+
+
 def carregar():
     agenda = json.load(open(os.path.join(RAIZ, "agenda.json"), encoding="utf-8"))
     caminho = os.path.join(RAIZ, "state", "postados.json")
@@ -148,6 +180,12 @@ def salvar(postados, caminho):
 
 
 def main():
+    if sys.argv[1:2] == ["liberados"]:
+        agenda, postados, _ = carregar()
+        for p in agenda["posts"]:
+            if p.get("liberacao") and p["id"] not in postados:
+                print(f"{p['id']}: {liberado(p)[1]}")
+        return
     if not TOKEN:
         sys.exit("Falta o segredo IG_TOKEN no repositório.")
     modo = sys.argv[1] if len(sys.argv) > 1 else "agendados"
@@ -181,6 +219,10 @@ def main():
         return
     falhou = False
     for p in alvo:
+        pode, motivo = liberado(p)
+        if not pode:
+            print(f"Não postado: {p['id']}: {motivo}")
+            continue
         try:
             mid = publicar(ig, p)
             postados[p["id"]] = {"media_id": mid, "postado_em": datetime.now(fuso).isoformat(timespec="minutes")}

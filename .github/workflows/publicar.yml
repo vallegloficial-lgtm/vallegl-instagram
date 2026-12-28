@@ -10,7 +10,7 @@ on:
         required: true
         default: verificar
         type: choice
-        options: [verificar, agendados, agora]
+        options: [verificar, agendados, agora, liberados]
       item:
         description: "Só para o modo 'agora': id do item da agenda (ex.: ter-22-reel)"
         required: false

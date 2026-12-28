@@ -187,6 +187,41 @@
         "media/Qui_31-12_Ano_Novo_story.mp4"
       ],
       "legenda": ""
+    },
+    {
+      "id": "sex-01-story",
+      "quando": "2027-01-01 10:00",
+      "tipo": "STORY",
+      "midias": [
+        "media/Sex_01-01_Story.jpg"
+      ],
+      "legenda": "",
+      "liberacao": "lib-ed36d0c8c452b56a"
+    },
+    {
+      "id": "sab-02-carrossel",
+      "quando": "2027-01-02 09:40",
+      "tipo": "CARROSSEL",
+      "midias": [
+        "media/Sab_02-01_carrossel_01.jpg",
+        "media/Sab_02-01_carrossel_02.jpg",
+        "media/Sab_02-01_carrossel_03.jpg",
+        "media/Sab_02-01_carrossel_04.jpg",
+        "media/Sab_02-01_carrossel_05.jpg",
+        "media/Sab_02-01_carrossel_06.jpg"
+      ],
+      "legenda": "Janeiro: 4 erros para arrumar no seu balcão.\n\n1. Avaliação só de boca. Com a plaquinha do Google, 1 toque e a página de avaliação abre.\n2. @ soletrado. Com a do Instagram, seu perfil abre pra ele seguir.\n3. Chave Pix ditada. Ela aparece no celular.\n4. Senha do Wi-Fi em papel. Troque por 1 toque.\n\nGoogle e Pix ao lado do caixa. Instagram onde o cliente espera. Wi-Fi na mesa.\n\nFunciona em celulares compatíveis com NFC. Atendemos o Vale do São Francisco, o Sertão do Araripe e o Cariri.\n\nComenta BALCÃO que eu te mando os 4 modelos no direct.\n\n#valenfc #plaquinhanfc #comerciolocal",
+      "liberacao": "lib-1ba9392b999a9c0a"
+    },
+    {
+      "id": "sab-02-story",
+      "quando": "2027-01-02 12:00",
+      "tipo": "STORY",
+      "midias": [
+        "media/Sab_02-01_Story.jpg"
+      ],
+      "legenda": "",
+      "liberacao": "lib-a611b3b4680160e2"
     }
   ]
 }
